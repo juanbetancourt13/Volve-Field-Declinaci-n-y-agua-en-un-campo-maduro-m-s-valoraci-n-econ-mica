@@ -1,0 +1,46 @@
+﻿Fuente,Variable,Qué significa,Para qué sirve
+Producción diaria,DATEPRD,Fecha del registro,Ubicar cada dato en el tiempo
+Producción diaria,WELL_BORE_CODE,Código interno del pozo,Identificador de la base de origen
+Producción diaria,NPD_WELL_BORE_CODE,Código oficial del pozo en el registro noruego,Cruzar con otras bases públicas
+Producción diaria,NPD_WELL_BORE_NAME,"Nombre del pozo, por ejemplo 15/9-F-1 C",Identificar el pozo
+Producción diaria,NPD_FIELD_NAME,Nombre del campo (VOLVE),Es el mismo para todos los registros
+Producción diaria,NPD_FACILITY_NAME,Instalación que recibe y procesa el fluido,"Dónde se separa el petróleo, gas y agua"
+Producción diaria,ON_STREAM_HRS,Horas del día en que el pozo estuvo produciendo,Mide disponibilidad (máximo 24)
+Producción diaria,AVG_DOWNHOLE_PRESSURE,Presión promedio en el fondo del pozo,Indica la presión que queda en el yacimiento
+Producción diaria,AVG_DOWNHOLE_TEMPERATURE,Temperatura promedio en el fondo,Dato técnico del estado del yacimiento
+Producción diaria,AVG_DP_TUBING,Caída de presión dentro de la tubería,Resistencia que el fluido encuentra al subir
+Producción diaria,AVG_ANNULUS_PRESS,Presión en el espacio entre dos tubos concéntricos del pozo,Control de seguridad del pozo
+Producción diaria,AVG_CHOKE_SIZE_P,"Apertura de la válvula que regula el caudal, en porcentaje",Cuánto se abre la canilla del pozo
+Producción diaria,AVG_CHOKE_UOM,Unidad de medida de la apertura,Acompaña a la variable anterior
+Producción diaria,AVG_WHP_P,"Presión en la boca del pozo, en superficie","Presión a la salida, medible sin bajar al fondo"
+Producción diaria,AVG_WHT_P,Temperatura en la boca del pozo,Dato operativo
+Producción diaria,DP_CHOKE_SIZE,Caída de presión a través de la válvula,Cuánta presión se pierde al regular el caudal
+Producción diaria,BORE_OIL_VOL,Petróleo producido ese día,"Volumen vendible, en metros cúbicos estándar"
+Producción diaria,BORE_GAS_VOL,Gas producido ese día,Volumen vendible o usado en la planta
+Producción diaria,BORE_WAT_VOL,Agua producida ese día,"Costo de tratamiento, no ingreso"
+Producción diaria,BORE_WI_VOL,Agua inyectada ese día,Agua que se devuelve al subsuelo para mantener la presión
+Producción diaria,FLOW_KIND,Si el día fue de producción o de inyección,Separa los dos tipos de operación
+Producción diaria,WELL_TYPE,Rol del pozo: OP (productor) o WI (inyector),Un mismo pozo puede cambiar de rol con el tiempo
+Producción mensual,Wellbore name,Nombre del pozo,Identificar el pozo
+Producción mensual,NPDCode,Código oficial del pozo,Cruzar con otras bases
+Producción mensual,Year / Month,Año y mes,Agrupar en el tiempo
+Producción mensual,On Stream,Horas de producción en el mes,Disponibilidad mensual
+Producción mensual,Oil,Petróleo del mes,Ingreso bruto potencial
+Producción mensual,Gas,Gas del mes,Ingreso bruto potencial
+Producción mensual,Water,Agua producida en el mes,Costo de manejo
+Producción mensual,GI,"Gas inyectado en el mes (en la base aparece como NULL, sin dato)",No se usó en este campo
+Producción mensual,WI,Agua inyectada en el mes (NULL en varias filas),Gasto para mantener presión
+Informe del sitio,Site / Slot,Lugar de la plataforma desde donde se perforan los pozos,Agrupa los pozos que salen de un mismo sitio
+Informe del sitio,Water Depth,Profundidad del mar en ese punto,Dato del entorno de la instalación
+Informe del sitio,Northing / Easting,Coordenadas planas en metros,Posición exacta del pozo
+Informe del sitio,Latitude / Longitude,"Posición en grados, minutos y segundos",Equivalente de las coordenadas planas
+Informe del sitio,Offset North / East,Desplazamiento respecto del punto de referencia,Posición relativa dentro del sitio
+Informe del sitio,Survey,Medición de la inclinación y dirección del pozo a distintas profundidades,Reconstruye por dónde pasó el pozo real
+Informe del sitio,Survey tool,"Instrumento usado para medir (magnético, giroscopio, etc.)",Define la precisión de la medición
+Informe del sitio,Plan,Diseño previsto de la trayectoria del pozo,Lo que se planeó antes de perforar
+Informe del sitio,Principal plan,El plan que se tomó como referencia,Plan oficial del pozo
+Informe del sitio,"Sidetrack (rama A, B, C)",Un nuevo tramo que se perfora desde un pozo existente,Permite reaprovechar un pozo
+Informe del sitio,Relief well,Pozo de alivio planificado para controlar un incidente,"Pozo de contingencia, no produce"
+Informe del sitio,Injector / Producer,Pozo que inyecta agua o que extrae fluido,Define el rol del pozo en el campo
+Informe del sitio,Hugin,Nombre de la formación de arenisca que contiene el petróleo,Es el reservorio objetivo
+Informe del sitio,Utsira,Nombre de una formación de agua salada usada para inyectar,Destino del agua inyectada
